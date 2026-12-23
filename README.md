@@ -1,5 +1,13 @@
 # FridgeLens
 
+## Demo
+
+<a href="docs/demo/fridgelens-teaser.mp4"><img src="docs/demo/teaser-preview.gif" width="640" alt="FridgeLens teaser: a change made offline syncs on reconnect"></a>
+
+[Watch the 49-second teaser](docs/demo/fridgelens-teaser.mp4)
+
+## About
+
 An Android app that reads the date from a photo of a food label and keeps a shared, expiration-sorted fridge list for roommates.
 
 | Fridge (offline) | Item | Household | Insights |
