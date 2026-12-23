@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.FridgeLens" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Matches the app backdrop so there is no white flash while it starts. -->
+        <item name="android:windowBackground">@color/runway_backdrop</item>
+    </style>
+</resources>

@@ -1,0 +1,5 @@
+.idea/
+.DS_Store
+
+# Firebase project config
+google-services.json

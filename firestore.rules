@@ -1,0 +1,96 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function householdPath(householdId) {
+      return /databases/$(database)/documents/households/$(householdId);
+    }
+
+    function isMember(householdId) {
+      return signedIn() && request.auth.uid in
+        get(householdPath(householdId)).data.memberUids;
+    }
+
+    // Each user reads and writes only their own profile.
+    match /users/{uid} {
+      allow read, write: if signedIn() && request.auth.uid == uid;
+    }
+
+    match /households/{householdId} {
+      // A household is read by its id, which only comes from an invite code
+      // or from being a member. Listing all households is never allowed.
+      allow get: if signedIn();
+
+      // Creating one: the creator is its only member, and only the fields
+      // the app writes are allowed.
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(
+             ['name', 'inviteCode', 'createdBy', 'memberUids', 'memberNames', 'createdAt'])
+        && request.resource.data.keys().hasAll(
+             ['name', 'inviteCode', 'createdBy', 'memberUids', 'memberNames', 'createdAt'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0
+        && request.resource.data.inviteCode is string
+        && request.resource.data.inviteCode.size() == 6
+        && request.resource.data.createdBy == request.auth.uid
+        && request.resource.data.memberUids == [request.auth.uid]
+        && request.resource.data.memberNames.keys().hasOnly([request.auth.uid])
+        && request.resource.data.createdAt == request.time;
+
+      // Joining and leaving: a signed-in user may add or remove only
+      // themselves (and their own display name). Nobody can change the name,
+      // the invite code, the creator, or another member.
+      allow update: if signedIn()
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['memberUids', 'memberNames'])
+        && request.resource.data.memberNames.diff(resource.data.memberNames).affectedKeys()
+             .hasOnly([request.auth.uid])
+        && request.resource.data.memberNames.keys().hasOnly(request.resource.data.memberUids)
+        && (
+          request.resource.data.memberUids.toSet() == resource.data.memberUids.toSet()
+          || request.resource.data.memberUids.toSet()
+               == resource.data.memberUids.toSet().union([request.auth.uid].toSet())
+          || request.resource.data.memberUids.toSet()
+               == resource.data.memberUids.toSet().difference([request.auth.uid].toSet())
+        );
+
+      allow delete: if false;
+
+      match /items/{itemId} {
+        allow read, delete: if isMember(householdId);
+        allow create, update: if isMember(householdId)
+          && request.resource.data.householdId == householdId;
+      }
+
+      // The activity feed: members read it and add their own events. An event
+      // is never deleted, and a retried upload may write the same one again.
+      match /activity/{eventId} {
+        allow read: if isMember(householdId);
+        allow create: if isMember(householdId)
+          && request.resource.data.actorUid == request.auth.uid
+          && request.resource.data.householdId == householdId;
+        allow update: if isMember(householdId)
+          && resource.data.actorUid == request.auth.uid
+          && request.resource.data.actorUid == request.auth.uid
+          && request.resource.data.householdId == householdId;
+      }
+    }
+
+    // Invite code -> household lookup. A code is created together with its
+    // household by that household's creator, and is never changed or reused.
+    match /inviteCodes/{code} {
+      allow get: if signedIn();
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['householdId'])
+        && request.resource.data.householdId is string
+        && getAfter(householdPath(request.resource.data.householdId)).data.createdBy
+             == request.auth.uid
+        && getAfter(householdPath(request.resource.data.householdId)).data.inviteCode == code;
+      allow update, delete: if false;
+    }
+  }
+}

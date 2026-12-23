@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The dark backdrop, so a phone in dark mode does not flash light while the app starts. -->
+    <color name="runway_backdrop">#FF0E1317</color>
+</resources>

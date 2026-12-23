@@ -1,0 +1,338 @@
+<resources>
+    <string name="app_name">FridgeLens</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_fridge">Fridge</string>
+    <string name="nav_household">Household</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_insights">Insights</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Fridge screen -->
+    <string name="filter_all">All</string>
+    <string name="filter_mine">Mine</string>
+    <string name="filter_shared">Shared</string>
+    <string name="section_expired">Expired</string>
+    <string name="section_use_soon">Use soon</string>
+    <string name="section_this_week">This week</string>
+    <string name="section_later">Later</string>
+    <string name="fridge_item_subtitle">%1$s · %2$s</string>
+    <plurals name="fridge_expiring_soon_title">
+        <item quantity="one">%d item expires soon</item>
+        <item quantity="other">%d items expire soon</item>
+    </plurals>
+    <string name="fridge_expiring_soon_body">Use them in the next 2 days</string>
+    <string name="expiry_expired">Expired</string>
+    <string name="expiry_today">Today</string>
+    <string name="expiry_tomorrow">Tomorrow</string>
+    <plurals name="expiry_in_days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <string name="fridge_empty_title">Nothing here yet</string>
+    <string name="fridge_empty_body">Scan your first item and we\'ll track when it expires.</string>
+    <string name="fridge_empty_scan">Scan an item</string>
+    <string name="fridge_add_manually">Add an item</string>
+    <string name="fridge_empty_add_manually">Add manually</string>
+    <string name="fridge_no_mine_title">Nothing added by you</string>
+    <string name="fridge_no_mine_body">None of the items in the fridge were added by you. See everything under All.</string>
+    <string name="fridge_no_shared_title">No shared items</string>
+    <string name="fridge_no_shared_body">Every item in the fridge is private to you. See everything under All.</string>
+    <string name="fridge_show_all">Show all items</string>
+    <string name="fridge_reminders_button">Turn on reminders</string>
+    <plurals name="sync_offline_waiting">
+        <item quantity="one">You\'re offline. %d change will sync when you reconnect.</item>
+        <item quantity="other">You\'re offline. %d changes will sync when you reconnect.</item>
+    </plurals>
+
+    <!-- Expiry reminder notifications -->
+    <string name="reminder_and">and</string>
+    <plurals name="reminder_more">
+        <item quantity="one">%d more</item>
+        <item quantity="other">%d more</item>
+    </plurals>
+    <string name="notification_channel_name">Expiry reminders</string>
+    <string name="notification_channel_description">A daily heads-up about items that expire soon. Choose how many days ahead in Settings.</string>
+
+    <!-- Household setup -->
+    <string name="household_setup_title">Set up your household</string>
+    <string name="household_setup_subtitle">Share one fridge with your roommates.</string>
+    <string name="household_create_title">Create a household</string>
+    <string name="household_name_label">Household name</string>
+    <string name="household_create_button">Create</string>
+    <string name="household_join_title">Join with a code</string>
+    <string name="household_code_label">Invite code</string>
+    <string name="household_join_button">Join</string>
+    <string name="household_error_blank_name">Enter a name for your household</string>
+    <string name="household_error_code_length">Codes are %1$d characters</string>
+    <string name="household_error_invalid_code">That code doesn\'t match a household</string>
+    <string name="household_error_network">Can\'t reach the server. Check your connection and try again.</string>
+    <string name="household_error_generic">Something went wrong. Try again.</string>
+
+    <!-- Household tab -->
+    <string name="household_invite_button">Invite roommates</string>
+    <string name="household_activity_title">Shared fridge activity</string>
+    <string name="household_activity_empty">No activity yet</string>
+    <string name="activity_you">You</string>
+    <string name="activity_someone">A roommate</string>
+    <string name="activity_added">%1$s added %2$s</string>
+    <string name="activity_used">%1$s used %2$s</string>
+    <string name="activity_discarded">%1$s threw out %2$s</string>
+    <string name="activity_just_now">Just now</string>
+    <plurals name="activity_minutes_ago">
+        <item quantity="one">%d minute ago</item>
+        <item quantity="other">%d minutes ago</item>
+    </plurals>
+    <string name="activity_today">Today at %1$s</string>
+    <string name="activity_yesterday">Yesterday at %1$s</string>
+    <string name="household_switch_button">Create or join a household</string>
+    <string name="household_none_title">You\'re not in a household yet</string>
+    <string name="household_leave_button">Leave household</string>
+    <string name="household_leave_title">Leave %1$s?</string>
+    <string name="household_leave_body">You\'ll stop seeing this household\'s shared items and activity, and your roommates will no longer see you as a member. Items only you can see stay on this phone.</string>
+    <string name="household_leave_confirm">Leave</string>
+    <string name="household_leave_cancel">Cancel</string>
+    <string name="household_leave_error_network">You\'re offline. Connect to the internet to leave the household.</string>
+    <string name="household_leave_error_generic">Couldn\'t leave the household. Try again.</string>
+    <string name="household_none_body">Create one or join with a code to share a fridge with your roommates.</string>
+
+    <!-- Invite roommates -->
+    <string name="invite_title">Invite roommates</string>
+    <string name="invite_subtitle">Share this code so roommates can join %1$s.</string>
+    <string name="invite_code_label">Invite code</string>
+    <string name="invite_copy">Copy code</string>
+    <string name="invite_copied">Copied</string>
+    <string name="invite_share">Share</string>
+    <string name="invite_share_text">Join my FridgeLens fridge with code %1$s</string>
+    <string name="invite_share_chooser">Share invite code</string>
+    <string name="invite_members_title">Members</string>
+    <string name="invite_continue">Continue to fridge</string>
+
+    <!-- Scan screen -->
+    <string name="scan_hint">Point the camera at the label</string>
+    <string name="scan_capture">Take photo</string>
+    <string name="scan_retake">Retake</string>
+    <string name="scan_use_photo">Use photo</string>
+    <string name="scan_permission_title">Camera access needed</string>
+    <string name="scan_permission_body">FridgeLens uses the camera to read the name and date on a food label.</string>
+    <string name="scan_permission_button">Allow camera</string>
+    <string name="scan_capture_failed">Couldn\'t take the photo. Try again.</string>
+    <string name="scan_photo_description">Photo of the label</string>
+    <string name="scan_reading">Reading the label…</string>
+    <string name="scan_result_title">Here\'s what we read</string>
+    <string name="scan_result_body">Check the name and date before adding the item.</string>
+    <string name="scan_continue">Continue</string>
+    <string name="scan_no_text_title">Couldn\'t read any text</string>
+    <string name="scan_no_text_body">Move closer to the label, hold the phone steady, and make sure the date is in the frame.</string>
+    <string name="scan_recognize_failed">Something went wrong while reading the photo. Try again.</string>
+    <string name="scan_dates_title">Dates found</string>
+    <string name="scan_no_date_title">Couldn\'t read a date</string>
+    <string name="scan_no_date_body">Try again in better light, with the date filling more of the frame.</string>
+    <string name="scan_no_date_next">You can also continue and enter the date yourself.</string>
+    <string name="scan_hint_dark">Too dark to read the label</string>
+    <string name="scan_hint_glare">Glare on the label. Tilt the item.</string>
+    <string name="scan_tip_dark_flash">Turn on the flash or move somewhere brighter.</string>
+    <string name="scan_tip_dark">Move somewhere brighter.</string>
+    <string name="scan_tip_glare">Angle the item so the shine moves off the text.</string>
+    <string name="scan_flash_turn_on">Turn on flash</string>
+    <string name="scan_flash_turn_off">Turn off flash</string>
+    <string name="scan_review_dark">This photo looks dark, so the label may be hard to read. Retake it if you can.</string>
+    <string name="scan_review_glare">There\'s glare on the label in this photo, so some text may be missed. Retake it if you can.</string>
+    <string name="scan_read_tip_dark">The photo was taken in low light. Turn on the flash or move somewhere brighter, then retake it.</string>
+    <string name="scan_read_tip_glare">Light was reflecting off the label. Tilt the item so the shine moves off the text, then retake it.</string>
+    <string name="scan_text_title">Everything we read</string>
+    <string name="date_kind_best_by">Best by</string>
+    <string name="date_kind_use_by">Use by</string>
+    <string name="date_kind_sell_by">Sell by</string>
+    <string name="date_kind_unknown">Date</string>
+    <string name="scan_date_candidate">%1$s · %2$s</string>
+    <string name="scan_date_source">from "%1$s"</string>
+
+    <!-- Welcome and sign-in (T-03) -->
+    <string name="welcome_tagline">Scan a label, get a reminder before it goes bad, and share one fridge with your roommates.</string>
+    <string name="welcome_create_account">Create account</string>
+    <string name="welcome_sign_in">I already have an account</string>
+    <string name="auth_back">Back</string>
+    <string name="auth_sign_in_title">Welcome back</string>
+    <string name="auth_sign_in_subtitle">Sign in to see your fridge.</string>
+    <string name="auth_create_title">Create your account</string>
+    <string name="auth_create_subtitle">Your roommates will see this name next to the items you add.</string>
+    <string name="auth_name_label">Your name</string>
+    <string name="auth_email_label">Email</string>
+    <string name="auth_password_label">Password</string>
+    <string name="auth_password_hint">At least %1$d characters</string>
+    <string name="auth_show_password">Show password</string>
+    <string name="auth_hide_password">Hide password</string>
+    <string name="auth_sign_in_button">Sign in</string>
+    <string name="auth_create_button">Create account</string>
+    <string name="auth_forgot_password">Forgot password?</string>
+    <string name="auth_reset_sent">Check your email for a reset link</string>
+    <string name="auth_or">or</string>
+    <string name="auth_google_button">Continue with Google</string>
+    <string name="auth_switch_to_create">New here? Create an account</string>
+    <string name="auth_switch_to_sign_in">Already have an account? Sign in</string>
+    <string name="auth_error_blank_name">Enter your name</string>
+    <string name="auth_error_invalid_email">Enter a valid email address</string>
+    <string name="auth_error_blank_password">Enter your password</string>
+    <string name="auth_error_short_password">Use at least 6 characters</string>
+    <string name="auth_error_wrong_credentials">That email and password don\'t match an account.</string>
+    <string name="auth_error_email_in_use">An account with this email already exists. Sign in instead.</string>
+    <string name="auth_error_no_google_account">No Google account on this device. Add one in Settings, or use email.</string>
+    <string name="auth_error_google_failed">Google sign-in didn\'t work. Try again or use email.</string>
+    <string name="auth_error_network">No internet connection. Check it and try again.</string>
+    <string name="auth_error_unknown">Something went wrong. Try again.</string>
+
+    <!-- Insights -->
+    <string name="insights_week_range">This week · %1$s – %2$s</string>
+    <string name="insights_of">%1$d of %2$d</string>
+    <plurals name="insights_items_used_up">
+        <item quantity="one">item used up</item>
+        <item quantity="other">items used up</item>
+    </plurals>
+    <plurals name="insights_thrown_out_count">
+        <item quantity="one">%d thrown out</item>
+        <item quantity="other">%d thrown out</item>
+    </plurals>
+    <!-- The count is how many items finished last week, so "1 of 1 was used up" reads correctly. -->
+    <plurals name="insights_better_than_last_week">
+        <item quantity="one">Better than last week, when %1$d of %2$d was used up</item>
+        <item quantity="other">Better than last week, when %1$d of %2$d were used up</item>
+    </plurals>
+    <plurals name="insights_worse_than_last_week">
+        <item quantity="one">Worse than last week, when %1$d of %2$d was used up</item>
+        <item quantity="other">Worse than last week, when %1$d of %2$d were used up</item>
+    </plurals>
+    <plurals name="insights_same_as_last_week">
+        <item quantity="one">Same as last week, when %1$d of %2$d was used up</item>
+        <item quantity="other">Same as last week, when %1$d of %2$d were used up</item>
+    </plurals>
+    <string name="insights_nothing_finished_yet">Nothing used up or thrown out yet this week.</string>
+    <string name="insights_legend_used">Used up · %1$d</string>
+    <string name="insights_legend_thrown_out">Thrown out · %1$d</string>
+    <string name="insights_split_description">This week: %1$d used up, %2$d thrown out</string>
+    <plurals name="insights_used_before_date">
+        <item quantity="one">%1$d of the %2$d item you used up was still before its date.</item>
+        <item quantity="other">%1$d of the %2$d items you used up were still before their date.</item>
+    </plurals>
+    <string name="insights_better">Better than last week</string>
+    <string name="insights_worse">Worse than last week</string>
+    <string name="insights_used">Used up</string>
+    <string name="insights_thrown_out">Thrown out</string>
+    <plurals name="insights_days_since_thrown_out">
+        <item quantity="one">%d day since anything was thrown out</item>
+        <item quantity="other">%d days since anything was thrown out</item>
+    </plurals>
+    <string name="insights_thrown_out_today">Something was thrown out today</string>
+    <string name="insights_no_waste_four_weeks">Nothing thrown out in the last 4 weeks</string>
+    <string name="insights_four_weeks">Last 4 weeks</string>
+    <string name="insights_four_weeks_body">Items used up and thrown out each week. Tap a week to see it.</string>
+    <string name="insights_this_week">This week</string>
+    <string name="insights_week_description">%1$s: %2$d used up, %3$d thrown out</string>
+    <string name="insights_week_detail">%1$s: %2$d used up, %3$d thrown out</string>
+    <plurals name="insights_past_date">
+        <item quantity="one">%d item in the fridge is past its date</item>
+        <item quantity="other">%d items in the fridge are past their date</item>
+    </plurals>
+    <string name="insights_past_date_body">Check them, then use or toss them.</string>
+    <string name="insights_open_fridge">Open Fridge</string>
+    <string name="insights_most_thrown_out">What you throw out most</string>
+    <string name="insights_last_four_weeks">Last 4 weeks</string>
+    <string name="insights_nothing_thrown_out">Nothing thrown out. Nice work.</string>
+    <plurals name="insights_times">
+        <item quantity="one">%d time</item>
+        <item quantity="other">%d times</item>
+    </plurals>
+    <plurals name="insights_lasts_days">
+        <item quantity="one">Usually thrown out %d day after it\'s added</item>
+        <item quantity="other">Usually thrown out %d days after it\'s added</item>
+    </plurals>
+    <string name="insights_lasts_under_a_day">Usually thrown out the day it\'s added</string>
+    <string name="insights_tip">Tip: buy %1$s in smaller amounts, or freeze some when you get home.</string>
+    <string name="insights_empty_title">No insights yet</string>
+    <string name="insights_empty_body">When you mark items as used up or thrown out in the Fridge, this tab shows how your fridge did each week.</string>
+
+    <!-- Settings -->
+    <string name="settings_reminders_title">Reminders</string>
+    <string name="settings_reminders_switch">Expiry reminders</string>
+    <string name="settings_reminders_switch_body">A daily heads-up at 9 AM about items that expire soon</string>
+    <string name="settings_reminders_blocked">Notifications are turned off for FridgeLens.</string>
+    <string name="settings_reminders_allow">Allow</string>
+    <string name="settings_reminders_days_title">Remind me before the date</string>
+    <plurals name="settings_reminders_days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <string name="settings_appearance_title">Appearance</string>
+    <string name="settings_appearance_system">System</string>
+    <string name="settings_appearance_light">Light</string>
+    <string name="settings_appearance_dark">Dark</string>
+    <string name="settings_account_title">Account</string>
+    <string name="settings_sign_out">Sign out</string>
+
+    <!-- Add item: Which date?, Confirm item, Manual entry -->
+    <string name="which_date_title">Which date?</string>
+    <string name="which_date_body">We found more than one date on the label. Pick the one that says when it expires.</string>
+    <string name="which_date_none">None of these</string>
+    <string name="confirm_item_title">Confirm item</string>
+    <string name="confirm_item_body">Check what we read and fix anything that\'s wrong.</string>
+    <string name="edit_item_title">Edit item</string>
+    <string name="edit_item_body">Fix anything that\'s wrong, then save.</string>
+    <string name="manual_entry_title">Add an item</string>
+    <string name="manual_entry_body">Enter the item and its date yourself.</string>
+    <string name="item_name_label">Name</string>
+    <string name="item_name_error">Enter a name for the item</string>
+    <string name="item_date_pick">Choose the date</string>
+    <string name="item_date_ok">OK</string>
+    <string name="item_date_error">Choose the date on the label</string>
+    <string name="item_date_kind_label">What the date means</string>
+    <string name="item_kind_unknown">Not sure</string>
+    <string name="item_location_label">Where it\'s stored</string>
+    <string name="location_top_shelf">Top shelf</string>
+    <string name="location_middle_shelf">Middle shelf</string>
+    <string name="location_door">Door</string>
+    <string name="location_crisper">Crisper</string>
+    <string name="location_freezer">Freezer</string>
+    <string name="location_pantry">Pantry</string>
+    <string name="item_quantity_label">Quantity</string>
+    <string name="item_quantity_less">−</string>
+    <string name="item_quantity_more">+</string>
+    <string name="item_shared_label">Share with household</string>
+    <string name="item_shared_hint">Turn off to keep it on this phone only</string>
+    <string name="item_cancel">Cancel</string>
+    <string name="item_save">Save</string>
+    <string name="item_save_error">Couldn\'t save the item. Nothing was changed. Try again.</string>
+    <string name="scan_enter_manually">Enter manually</string>
+    <string name="fridge_item_subtitle_no_location">%1$s</string>
+
+    <!-- Item detail -->
+    <string name="item_detail_date_label">Date on the label</string>
+    <string name="item_detail_location_label">Stored in</string>
+    <string name="item_detail_added_by_label">Added by</string>
+    <string name="item_detail_visibility_label">Visible to</string>
+    <string name="item_detail_shared">Everyone in the household</string>
+    <string name="item_detail_private">Only you, on this phone</string>
+    <string name="item_detail_use_one">Use one</string>
+    <string name="item_detail_edit">Edit</string>
+    <string name="item_detail_mark_used">Mark used</string>
+    <string name="item_detail_mark_discarded">Mark discarded</string>
+    <string name="item_marked_used">%1$s marked as used</string>
+    <string name="item_marked_discarded">%1$s marked as discarded</string>
+    <string name="item_undo">Undo</string>
+    <string name="item_undo_failed">Couldn\'t undo that. Add the item again if you still have it.</string>
+    <string name="conflict_title">Two versions of %1$s</string>
+    <string name="conflict_body">You and a roommate both changed this item. Choose which version to keep.</string>
+    <string name="conflict_mine_heading">Your version</string>
+    <string name="conflict_theirs_heading">Their version</string>
+    <string name="conflict_field_name">Name</string>
+    <string name="conflict_field_quantity">Quantity</string>
+    <string name="conflict_field_status">Status</string>
+    <string name="conflict_status_active">In the fridge</string>
+    <string name="conflict_status_used">Used up</string>
+    <string name="conflict_status_discarded">Thrown out</string>
+    <string name="conflict_value_none">Not set</string>
+    <string name="conflict_keep_mine">Keep mine</string>
+    <string name="conflict_keep_theirs">Keep theirs</string>
+    <string name="conflict_decide_later">Decide later</string>
+    <string name="conflict_error">Couldn\'t save your choice. Try again.</string>
+    <string name="item_detail_update_error">Couldn\'t save that change. The item is as it was. Try again.</string>
+</resources>
