@@ -2,7 +2,7 @@
 
 ## Demo
 
-<a href="https://github.com/user-attachments/assets/73aba79c-4951-4794-9c5f-61a0c32649fa"><img src="docs/demo/teaser-preview.gif" width="640" alt="FridgeLens teaser: a change made offline syncs on reconnect"></a>
+<img src="docs/demo/teaser-preview.gif" width="640" alt="FridgeLens teaser: a change made offline syncs on reconnect">
 
 Watch the 49-second teaser:
 
